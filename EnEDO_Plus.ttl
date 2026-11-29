@@ -1,0 +1,379 @@
+@prefix : <http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39/> .
+
+<http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#belongsToRoute
+:belongsToRoute rdf:type owl:ObjectProperty ;
+                rdfs:domain :Observation ,
+                            :TrafficSign ;
+                rdfs:range :Route .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasAcceleration
+:hasAcceleration rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Vehicle ;
+                 rdfs:range :Observation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasLocation
+:hasLocation rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasObservation
+:hasObservation rdf:type owl:ObjectProperty ;
+                rdfs:domain :Vehicle ;
+                rdfs:range :Observation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasPosition
+:hasPosition rdf:type owl:ObjectProperty ;
+             rdfs:domain :CurrentLocation ;
+             rdfs:range :CurrentPosition .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasRecommendation
+:hasRecommendation rdf:type owl:ObjectProperty ;
+                   rdfs:domain :DrivingEfficiency ;
+                   rdfs:range :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasRouteSegment
+:hasRouteSegment rdf:type owl:ObjectProperty ;
+                 owl:inverseOf :isPartOfRoute ;
+                 rdfs:domain :Route .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasSpeed
+:hasSpeed rdf:type owl:ObjectProperty ;
+          rdfs:domain :Vehicle ;
+          rdfs:range :Observation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#hasTrafficSign
+:hasTrafficSign rdf:type owl:ObjectProperty ;
+                rdfs:range :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#isNearSign
+:isNearSign rdf:type owl:ObjectProperty ;
+            rdfs:domain :Observation ;
+            rdfs:range :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#isOnRoad
+:isOnRoad rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#isPartOfRoute
+:isPartOfRoute rdf:type owl:ObjectProperty ;
+               rdfs:range :Route .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#madeByVehicle
+:madeByVehicle rdf:type owl:ObjectProperty ;
+               rdfs:domain :Observation ;
+               rdfs:range :Vehicle .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#supportsInferenceOf
+:supportsInferenceOf rdf:type owl:ObjectProperty ;
+                     rdfs:domain :TrafficSign ;
+                     rdfs:range :DrivingContext .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#dateTime
+:dateTime rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#id
+:id rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#lat
+:lat rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#lon
+:lon rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#timeStamp
+:timeStamp rdf:type owl:DatatypeProperty ;
+           rdfs:range xsd:float .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#x
+:x rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#y
+:y rdf:type owl:DatatypeProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ApproachingGiveWaySign
+:ApproachingGiveWaySign rdf:type owl:Class ;
+                        rdfs:subClassOf :ApproachingTrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ApproachingSpeedLimitSign
+:ApproachingSpeedLimitSign rdf:type owl:Class ;
+                           rdfs:subClassOf :ApproachingTrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ApproachingStopSign
+:ApproachingStopSign rdf:type owl:Class ;
+                     rdfs:subClassOf :ApproachingTrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ApproachingTrafficSign
+:ApproachingTrafficSign rdf:type owl:Class ;
+                        rdfs:subClassOf :DrivingContext .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ApproachingTunnelAheadSign
+:ApproachingTunnelAheadSign rdf:type owl:Class ;
+                            rdfs:subClassOf :ApproachingTrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#CurrentLocation
+:CurrentLocation rdf:type owl:Class ;
+                 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasPosition ;
+                                   owl:someValuesFrom :CurrentPosition
+                                 ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#CurrentPosition
+:CurrentPosition rdf:type owl:Class ;
+                 rdfs:subClassOf :Position .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#DrivingContext
+:DrivingContext rdf:type owl:Class ;
+                rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty :supportsInferenceOf ;
+                                  owl:someValuesFrom :VehicleDrivingBehavior
+                                ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#DrivingEfficiency
+:DrivingEfficiency rdf:type owl:Class ;
+                   rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasRecommendation ;
+                                     owl:someValuesFrom :Recommendation
+                                   ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#EfficientStop
+:EfficientStop rdf:type owl:Class ;
+               rdfs:subClassOf :DrivingEfficiency .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#FullStopBehavior
+:FullStopBehavior rdf:type owl:Class ;
+                  rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#FullStopRecommendation
+:FullStopRecommendation rdf:type owl:Class ;
+                        rdfs:subClassOf :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#GiveWaySign
+:GiveWaySign rdf:type owl:Class ;
+             rdfs:subClassOf :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#HarshBrakeBehavior
+:HarshBrakeBehavior rdf:type owl:Class ;
+                    rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#HeadLightOnContext
+:HeadLightOnContext rdf:type owl:Class ;
+                    rdfs:subClassOf :MandatoryActionContext .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#HeadLightsOnRecommendation
+:HeadLightsOnRecommendation rdf:type owl:Class ;
+                            rdfs:subClassOf :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#HighFuelConsumption
+:HighFuelConsumption rdf:type owl:Class ;
+                     rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#InefficientStop
+:InefficientStop rdf:type owl:Class ;
+                 rdfs:subClassOf :DrivingEfficiency .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Infrastucture
+:Infrastucture rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#LowFuelConsumption
+:LowFuelConsumption rdf:type owl:Class ;
+                    rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#MandatoryActionContext
+:MandatoryActionContext rdf:type owl:Class ;
+                        rdfs:subClassOf :DrivingContext .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#MandatoryStopContext
+:MandatoryStopContext rdf:type owl:Class ;
+                      rdfs:subClassOf :MandatoryActionContext .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#ManeuverRecommendation
+:ManeuverRecommendation rdf:type owl:Class ;
+                        rdfs:subClassOf :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Observation
+:Observation rdf:type owl:Class ;
+             rdfs:subClassOf [ rdf:type owl:Restriction ;
+                               owl:onProperty :belongsToRoute ;
+                               owl:someValuesFrom :Route
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :isNearSign ;
+                               owl:someValuesFrom :TrafficSign
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :madeByVehicle ;
+                               owl:someValuesFrom :Vehicle
+                             ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Position
+:Position rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty :timeStamp ;
+                            owl:someValuesFrom xsd:float
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :x ;
+                            owl:someValuesFrom xsd:double
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :y ;
+                            owl:someValuesFrom xsd:double
+                          ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Recommendation
+:Recommendation rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#RollingStopBehavior
+:RollingStopBehavior rdf:type owl:Class ;
+                     rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Route
+:Route rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasRouteSegment ;
+                         owl:someValuesFrom :RouteSegment
+                       ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#RouteSegment
+:RouteSegment rdf:type owl:Class ;
+              rdfs:subClassOf :Route .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#SmoothBrakingPattern
+:SmoothBrakingPattern rdf:type owl:Class ;
+                      rdfs:subClassOf :VehicleDrivingBehavior .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#SmoothDecelerationRecommendation
+:SmoothDecelerationRecommendation rdf:type owl:Class ;
+                                  rdfs:subClassOf :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#SpeedLimitSign
+:SpeedLimitSign rdf:type owl:Class ;
+                rdfs:subClassOf :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#StopSign
+:StopSign rdf:type owl:Class ;
+          rdfs:subClassOf :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#TrafficSign
+:TrafficSign rdf:type owl:Class ;
+             rdfs:subClassOf :Infrastucture ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :belongsToRoute ;
+                               owl:someValuesFrom :Route
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :supportsInferenceOf ;
+                               owl:someValuesFrom :DrivingContext
+                             ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#TunnelAheadSign
+:TunnelAheadSign rdf:type owl:Class ;
+                 rdfs:subClassOf :TrafficSign .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#Vehicle
+:Vehicle rdf:type owl:Class ;
+         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasAcceleration ;
+                           owl:someValuesFrom :Observation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasLocation ;
+                           owl:someValuesFrom :CurrentLocation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasObservation ;
+                           owl:someValuesFrom :Observation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasSpeed ;
+                           owl:someValuesFrom :Observation
+                         ] .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#VehicleCurrentStateRecommendation
+:VehicleCurrentStateRecommendation rdf:type owl:Class ;
+                                   rdfs:subClassOf :Recommendation .
+
+
+###  http://www.semanticweb.org/iris/ontologies/2026/10/untitled-ontology-39#VehicleDrivingBehavior
+:VehicleDrivingBehavior rdf:type owl:Class ;
+                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                          owl:onProperty :supportsInferenceOf ;
+                                          owl:someValuesFrom :DrivingEfficiency
+                                        ] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
